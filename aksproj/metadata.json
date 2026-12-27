@@ -1,6 +1,0 @@
-{
-  "name": "AKS Call Center & IVR Console",
-  "description": "Outbound SIM gateway dialer, IVR recording console, live call monitor, and call report log.",
-  "requestFramePermissions": ["microphone"],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
